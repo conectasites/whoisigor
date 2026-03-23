@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Igor Rocha Breve | Front-End Developer</title>
+
+<style>
+body{
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#0f172a,#020617);
+  color:white;
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 40px;
+}
+
+.logo{
+  font-weight:bold;
+  font-size:20px;
+}
+
+.lang button{
+  margin-left:10px;
+  background:#1e293b;
+  border:none;
+  color:white;
+  padding:8px 12px;
+  cursor:pointer;
+  border-radius:6px;
+}
+
+.hero{
+  text-align:center;
+  padding:100px 20px;
+}
+
+.hero img{
+  width:160px;
+  border-radius:50%;
+  margin-bottom:20px;
+  border:3px solid #3b82f6;
+}
+
+h1{
+  font-size:2.8em;
+}
+
+p{
+  max-width:600px;
+  margin:20px auto;
+  color:#cbd5e1;
+}
+
+.btn{
+  background:#3b82f6;
+  padding:12px 25px;
+  border-radius:8px;
+  text-decoration:none;
+  color:white;
+  display:inline-block;
+  margin-top:20px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#2563eb;
+}
+
+.projects{
+  padding:60px 20px;
+  text-align:center;
+}
+
+.project-card{
+  background:#1e293b;
+  padding:20px;
+  margin:15px auto;
+  max-width:400px;
+  border-radius:10px;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  color:#94a3b8;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Igor.dev</div>
+  <div class="lang">
+    <button onclick="setLang('pt')">PT</button>
+    <button onclick="setLang('en')">EN</button>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="https://i.ibb.co/Jw1G5XzL/imagem-2026-03-22-214634559.png" alt="imagem-2026-03-22-214634559" >
+  <h1 id="title">Desenvolvedor Front-End</h1>
+  <p id="desc">Crio sites modernos, rápidos e responsivos para ajudar empresas a crescer online.</p>
+  <a href="mailto:igorrochabreve@gmail.com" class="btn" id="btn">Fale comigo</a>
+</section>
+
+<section class="projects">
+  <h2 id="projTitle">Projetos</h2>
+
+  <div class="project-card">
+    <h3>Landing Page Moderna</h3>
+    <p>Site rápido e responsivo com foco em conversão.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Site Empresarial</h3>
+    <p>Design profissional para negócios locais.</p>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Igor Rocha Breve
+</footer>
+
+<script>
+const content = {
+  pt: {
+    title: "Desenvolvedor Front-End",
+    desc: "Crio sites modernos, rápidos e responsivos para ajudar empresas a crescer online.",
+    btn: "Fale comigo",
+    projTitle: "Projetos"
+  },
+  en: {
+    title: "Front-End Developer",
+    desc: "I build modern, fast and responsive websites to help businesses grow online.",
+    btn: "Contact me",
+    projTitle: "Projects"
+  }
+};
+
+function setLang(lang){
+  document.getElementById("title").innerText = content[lang].title;
+  document.getElementById("desc").innerText = content[lang].desc;
+  document.getElementById("btn").innerText = content[lang].btn;
+  document.getElementById("projTitle").innerText = content[lang].projTitle;
+}
+</script>
+
+</body>
+</html>
